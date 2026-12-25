@@ -11,14 +11,14 @@ keyboards or gamepads, with optional CPU opponents.
 The vehicles run on the **DUBURI ROV simulator**'s own physics: 6-DOF hydrodynamics,
 Blue Robotics T200 / T500 thruster curves, ArduSub-style stabilise + depth hold, EOS-80 sea
 water. The physics modules in `src/physics`, `src/alloc`, `src/core` and `src/hydro` come
-unchanged from the [DUBURI simulator](https://github.com/jarifalamclaude-max/simulator).
+unchanged from the [DUBURI simulator](https://github.com/jarif-alam/simulator).
 
 ## ▶ Play
 
 * **Offline, no install:** download [`dist/life-as-duburi.html`](dist/life-as-duburi.html) and
   double-click it. Everything (code, textures, logo, sound) is inside that one file.
 * **On GitHub Pages:** in *Settings → Pages* choose branch `main`, folder `/docs`; the game is
-  then at `https://jarifalamclaude-max.github.io/LIFE_AS_DUBURI/`.
+  then at `https://jarif-alam.github.io/LIFE_AS_DUBURI/`.
 
 Chrome, Edge or Firefox with WebGL2. Gamepads (PlayStation / Xbox) work in Chrome and Edge.
 If a laptop struggles, set *Graphics* to Medium or Low in the pause menu.
